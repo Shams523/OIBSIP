@@ -1,0 +1,174 @@
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        padding: 15px 20px;
+    }
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav p {
+        font-size: 28px;
+    }
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav ul li a {
+        font-size: 14px;
+    }
+    #Home {
+        flex-direction: column;
+        gap: 40px;
+        padding: 50px 20px;
+        text-align: center;
+    }
+    .text {
+        align-items: center;
+    }
+
+    .text h1 {
+        font-size: 45px;
+    }
+
+    .text span {
+        line-height: 25px;
+    }
+
+    .photo {
+        width: 100%;
+    }
+
+    .photo img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+    }
+
+    #About {
+        flex-direction: column;
+        gap: 40px;
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .about-photo {
+        width: 100%;
+    }
+
+    .about-photo img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .about-text {
+        align-items: center;
+    }
+
+    .about-text p {
+        font-size: 20px;
+    }
+
+    .about-text h2 {
+        font-size: 35px;
+    }
+
+    .about-text span {
+        line-height: 25px;
+    }
+
+
+    #info {
+        padding: 50px 20px;
+    }
+
+    .info-text p {
+        font-size: 20px;
+    }
+
+    .info-text h3 {
+        font-size: 32px;
+    }
+
+    .info-text span {
+        line-height: 25px;
+    }
+
+    .divs {
+        flex-direction: column;
+        gap: 25px;
+        margin: 30px 0;
+    }
+
+    .divs div {
+        width: 90%;
+        height: auto;
+        min-height: 230px;
+        padding: 25px 15px;
+    }
+
+    .divs div p {
+        font-size: 20px;
+    }
+
+
+    #Products {
+        padding: 50px 20px;
+    }
+
+    .product-text h3 {
+        font-size: 32px;
+    }
+
+    .product-text span {
+        line-height: 25px;
+    }
+
+    .products {
+        flex-direction: column;
+        gap: 30px;
+        margin: 30px 0;
+    }
+
+    .products div {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .products div img {
+        height: auto;
+        max-height: 250px;
+        object-fit: cover;
+    }
+
+    #Contact {
+        padding: 50px 20px;
+    }
+
+    #Contact h4 {
+        font-size: 30px;
+    }
+
+    #Contact span {
+        line-height: 25px;
+    }
+
+
+    footer {
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    footer div ul {
+        padding: 0;
+    }
+
+    .final {
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+}
