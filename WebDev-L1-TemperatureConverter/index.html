@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/style2.css">
+</head>
+<body>
+    <!-- the whole content  -->
+    <div class="container">
+        <!-- the box of convert -->
+        <div class="box-convert">
+           <i class="fa-solid fa-temperature-three-quarters"></i>
+            <h1> Temperature Converter</h1>
+            <p> Convert Temperatures quickly and  accurately.</p>
+            <div class="degree">
+            <label for=" degree">Enter Temperature  </label>
+            <input type="number" id="degree" placeholder=" Enter a value"></div>
+            <div class="types">
+             <label for=" types">Convert from</label>
+            <select name="types" id="types">
+                <option value="Celsius"> Celsius (°C)</option>
+                <option value="Fahrenheit"> Fahrenheit (°F)</option>
+                <option value="kelvin"> kelvin (K)</option>
+                </select></div>
+               <div id="message-div">
+                <p id="message"></p>
+               </div>
+                <div class="buttons">
+            <button id="temperature"> Convert Temperature</button>
+            <button id="clear"> Clear</button></div>
+            <!-- to show result -->
+            <div class="hidden" id="result">
+                <p class="par-result">Results</p>
+                <div id="text1" class="div-">
+                    <div>
+                    <h3 id="cel">Celsius</h3>
+                    <p id="p-cel"></p>
+                </div>
+                    <span id="s-cel"></span>
+                </div>
+                <div id="text2" class="div-">
+                    <div >
+                    <h3 id="fah">Fahrenheit</h3>
+                    <p id="p-fah"></p>
+                </div>
+                    <span id="s-fah"></span>
+                </div>
+                <div id="text3" class="div-">
+                    <div >
+                    <h3 id="k">kelvin</h3>
+                    <p id="p-k"></p>
+                </div>
+                <span id="s-k"></span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>

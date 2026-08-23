@@ -1,0 +1,157 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    background-color: darkblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box-convert{
+    width: 35%;
+    height: max-content;
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin: 20px auto;
+   
+}
+.box-convert i{
+    font-size: 50px;
+    color: darkblue;
+    margin-bottom: 10px;
+}
+.box-convert p{
+    color: rgba(128, 128, 128, 0.689);
+    font-size: 18px;
+    margin: 10px;
+}
+.degree{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+}
+.degree label{
+    margin-bottom: 5px;
+}
+.degree input{
+    padding: 10px;
+    border-radius: 10px;
+    border: none ;
+    background-color: rgba(128, 128, 128, 0.158);
+    outline: none;
+}
+.degree input:hover{
+    border: 2px solid blue;
+}
+.types{
+     width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+}
+.types label{
+    margin-bottom: 5px;
+}
+.types select{
+    padding: 10px;
+    border-radius: 10px;
+    border: none ;
+    background-color: rgba(128, 128, 128, 0.158);
+    outline: none;
+    margin-bottom: 20px;
+}
+.types select:hover{
+    border: 2px solid blue;
+}
+.buttons{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    margin-top: 0;
+}
+.buttons #temperature{
+    width: 75%;
+    margin: 1px;
+    border-radius: 10px;
+    padding: 10px;
+    outline: none;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.buttons #clear{
+    width: 25%;
+    margin: 1px;
+     border-radius: 10px;
+    padding: 10px;
+    outline: none;
+    background-color: #80808028;
+    border: 2px solid darkblue;
+    color:  darkblue;
+    cursor: pointer;
+}
+.buttons #temperature:hover{
+   transform: scaleY(1.1);
+}
+.buttons #clear:hover{
+    background-color: darkblue;
+    color: white;
+}
+.hidden{
+    display: none;
+}
+#result{
+    text-align: start;
+}
+.red{
+    border: 2px solid red !important;
+}
+.show_result{
+    display: flex;
+ flex-direction: column;
+ gap:10px;
+}
+.show_result .par-result{
+    font-size: 24px;
+}
+.show_result .div-{
+    display: flex;
+    justify-content: space-between;
+    background-color: #80808028;
+    width: 80%;
+    padding: 10px;
+    align-items: center;
+    border-radius: 16px;
+}
+
+.show_result div div{
+    display: flex;
+ flex-direction: column;
+  padding: 10px;
+}
+.show_result div  div h3{
+    color: darkblue;
+}
+.show_result div  div p {
+    color:gray;
+}
+.show_result div  div span {
+    color:black;
+    font-size: 24px;
+    font-weight: bold;
+    padding-left: 5px;
+}

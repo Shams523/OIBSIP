@@ -1,0 +1,128 @@
+/*  Responsive Design*/
+
+/* Tablets */
+@media (max-width: 992px) {
+
+    .box-convert {
+        width: 60%;
+    }
+
+    .show_result .div- {
+        width: 90%;
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .container {
+        padding: 20px 10px;
+        align-items: flex-start;
+    }
+
+    .box-convert {
+        width: 90%;
+        min-width: 0;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        padding: 18px;
+    }
+
+    .box-convert i {
+        font-size: 45px;
+    }
+
+    .box-convert p {
+        font-size: 16px;
+    }
+
+    .buttons {
+        gap: 5px;
+    }
+
+    .buttons #temperature {
+        width: 70%;
+    }
+
+    .buttons #clear {
+        width: 30%;
+    }
+
+    .show_result .div- {
+        width: 100%;
+        padding: 8px;
+    }
+
+    .show_result div div {
+        padding: 8px;
+    }
+
+    .show_result div div span {
+        font-size: 20px;
+    }
+
+}
+
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .box-convert {
+        width: 100%;
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .box-convert i {
+        font-size: 40px;
+    }
+
+    .box-convert p {
+        font-size: 15px;
+        margin: 8px;
+    }
+
+    .degree input,
+    .types select {
+        padding: 9px;
+    }
+
+    .buttons #temperature,
+    .buttons #clear {
+        padding: 9px 5px;
+        font-size: 14px;
+    }
+
+    .show_result {
+        gap: 8px;
+    }
+
+    .show_result .par-result {
+        font-size: 20px;
+    }
+
+    .show_result .div- {
+        width: 100%;
+        padding: 6px;
+        border-radius: 12px;
+    }
+
+    .show_result div div {
+        padding: 6px;
+    }
+
+    .show_result div div h3 {
+        font-size: 16px;
+    }
+
+    .show_result div div p {
+        font-size: 13px;
+    }
+
+    .show_result div div span {
+        font-size: 18px;
+    }
+
+}
